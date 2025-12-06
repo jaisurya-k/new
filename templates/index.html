@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Flask + PostgreSQL</title>
+</head>
+<body style="font-family: Arial; margin: 40px;">
+    <h1>Add User</h1>
+
+    <form action="/add_user" method="POST">
+        <label>Enter Name:</label>
+        <input type="text" name="username" required>
+        <button type="submit">Add</button>
+    </form>
+
+    <hr>
+
+    <h2>All Users</h2>
+    <a href="/users">View Users (JSON)</a>
+</body>
+</html>
